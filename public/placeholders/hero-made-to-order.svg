@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="Kova Goods Made-to-Order Collection placeholder banner">
+  <rect width="1200" height="760" fill="#F4F4F5"/>
+  <rect x="32" y="32" width="1136" height="696" rx="20" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="2"/>
+  <line x1="32" y1="108" x2="1168" y2="108" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="64" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="600" fill="#71717A" letter-spacing="1.6">MADE-TO-ORDER COLLECTION · PLACEHOLDER PREVIEW</text>
+  <text x="1136" y="78" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#71717A">SHIPS IN 5–7 BUSINESS DAYS</text>
+
+  <!-- Three minimal silhouettes side by side: Raglan Tee, Tote Bag, Coffee Mug -->
+  <g transform="translate(290, 385)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-75,-125 L-38,-136 C-20,-118 20,-118 38,-136 L75,-125 L150,-52 L114,-8 L82,-38 L82,125 L-82,125 L-82,-38 L-114,-8 L-150,-52 Z" fill="#FFFFFF" stroke="#27272A" stroke-width="3.5"/>
+    <path d="M-75,-125 L-38,-136 L-82,-38 L-114,-8 L-150,-52 Z" fill="#3F3F46" stroke="#27272A" stroke-width="3.5"/>
+    <path d="M75,-125 L38,-136 L82,-38 L114,-8 L150,-52 Z" fill="#3F3F46" stroke="#27272A" stroke-width="3.5"/>
+    <text x="0" y="175" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#52525B">OVERSIZED TEES</text>
+  </g>
+
+  <g transform="translate(650, 395)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-48,-58 C-48,-132 48,-132 48,-58" stroke="#27272A" stroke-width="9"/>
+    <path d="M-94,-58 L94,-58 L106,108 C106,118 98,125 88,125 L-88,125 C-98,125 -106,118 -106,108 Z" fill="#FFFFFF" stroke="#27272A" stroke-width="3.5"/>
+    <rect x="-94" y="-58" width="188" height="20" fill="#F4F4F5" stroke="#27272A" stroke-width="3"/>
+    <text x="0" y="165" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#52525B">EVERYDAY TOTE</text>
+  </g>
+
+  <g transform="translate(945, 405)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M62,-48 L92,-48 C114,-48 118,-30 118,0 C118,30 114,48 92,48 L62,48" stroke="#18181B" stroke-width="13"/>
+    <path d="M-68,-76 L68,-76 L68,84 C68,98 54,108 0,108 C-54,108 -68,98 -68,84 Z" fill="#18181B" stroke="#09090B" stroke-width="3.5"/>
+    <ellipse cx="0" cy="-76" rx="68" ry="13" fill="#27272A" stroke="#52525B" stroke-width="2.5"/>
+    <text x="0" y="155" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#52525B">11 OZ MUG</text>
+  </g>
+
+  <text x="600" y="670" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="500" fill="#52525B">Small-Batch Made-to-Order Essentials · Product Photos Coming Soon</text>
+</svg>

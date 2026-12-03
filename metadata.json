@@ -1,0 +1,6 @@
+{
+  "name": "KOVA Goods",
+  "description": "Curated online store for physical design objects and digital craft products, featuring catalog filtering, cart, Razorpay test payments, order confirmation emails, and a secure admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

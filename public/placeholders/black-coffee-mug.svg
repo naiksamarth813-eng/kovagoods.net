@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Black Coffee Mug 11 oz placeholder image">
+  <rect width="800" height="600" fill="#F4F4F5"/>
+  <rect x="24" y="24" width="752" height="552" rx="16" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="2"/>
+  <line x1="24" y1="96" x2="776" y2="96" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="52" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" fill="#71717A" letter-spacing="1.5">PLACEHOLDER IMAGE · DRINKWARE</text>
+  <text x="748" y="68" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#A1A1AA">04 / 04</text>
+
+  <!-- 11 oz Black Coffee Mug Vector -->
+  <g transform="translate(388, 322)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Steam Lines -->
+    <path d="M-32,-125 C-38,-145 -22,-160 -28,-180" stroke="#A1A1AA" stroke-width="2.5"/>
+    <path d="M0,-130 C-6,-152 10,-166 4,-188" stroke="#A1A1AA" stroke-width="2.5"/>
+    <path d="M32,-125 C26,-145 42,-160 36,-180" stroke="#A1A1AA" stroke-width="2.5"/>
+    <!-- Handle -->
+    <path d="M84,-64 L124,-64 C150,-64 156,-42 156,-4 C156,34 150,58 124,58 L84,58" stroke="#18181B" stroke-width="16"/>
+    <path d="M84,-64 L124,-64 C144,-64 148,-42 148,-4 C148,34 144,58 124,58 L84,58" stroke="#3F3F46" stroke-width="2"/>
+    <!-- Mug Cylinder Body -->
+    <path d="M-86,-96 L86,-96 L86,102 C86,120 68,130 0,130 C-68,130 -86,120 -86,102 Z" fill="#18181B" stroke="#09090B" stroke-width="3.5"/>
+    <!-- Rim Ellipse -->
+    <ellipse cx="0" cy="-96" rx="86" ry="16" fill="#27272A" stroke="#52525B" stroke-width="2.5"/>
+    <!-- Subtle Specular Highlight -->
+    <line x1="-58" y1="-64" x2="-58" y2="96" stroke="#3F3F46" stroke-width="8" opacity="0.65"/>
+  </g>
+
+  <text x="400" y="518" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#18181B">Black Coffee Mug 11 oz</text>
+  <text x="400" y="546" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#71717A">Matte Ceramic · 325 ml · Made to Order</text>
+</svg>

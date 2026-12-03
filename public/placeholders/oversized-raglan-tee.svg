@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Oversized Raglan Tee placeholder image">
+  <rect width="800" height="600" fill="#F4F4F5"/>
+  <rect x="24" y="24" width="752" height="552" rx="16" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="2"/>
+  <line x1="24" y1="96" x2="776" y2="96" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="52" y="68" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="600" fill="#71717A" letter-spacing="1.5">PLACEHOLDER IMAGE · APPAREL</text>
+  <text x="748" y="68" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#A1A1AA">01 / 04</text>
+
+  <!-- Raglan Tee Minimal Vector -->
+  <g transform="translate(400, 315)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Main Torso -->
+    <path d="M-85,-140 L-42,-152 C-24,-132 24,-132 42,-152 L85,-140 L175,-60 L132,-8 L95,-42 L95,145 L-95,145 L-95,-42 L-132,-8 L-175,-60 Z" fill="#FFFFFF" stroke="#27272A" stroke-width="3.5"/>
+    <!-- Raglan Sleeve Contrast Fill -->
+    <path d="M-85,-140 L-42,-152 L-95,-42 L-132,-8 L-175,-60 Z" fill="#3F3F46" stroke="#27272A" stroke-width="3.5"/>
+    <path d="M85,-140 L42,-152 L95,-42 L132,-8 L175,-60 Z" fill="#3F3F46" stroke="#27272A" stroke-width="3.5"/>
+    <!-- Collar Rib -->
+    <path d="M-42,-152 C-24,-128 24,-128 42,-152" stroke="#27272A" stroke-width="3.5"/>
+    <path d="M-36,-149 C-20,-136 20,-136 36,-149" stroke="#71717A" stroke-width="1.5"/>
+    <!-- Subtle Hem Stitch -->
+    <line x1="-92" y1="130" x2="92" y2="130" stroke="#D4D4D8" stroke-width="1.5" stroke-dasharray="6 4"/>
+  </g>
+
+  <text x="400" y="518" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600" fill="#18181B">Oversized Raglan Tee</text>
+  <text x="400" y="546" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#71717A">Sizes XS–XXL · 4 Colorways · Made to Order</text>
+</svg>
